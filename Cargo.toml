@@ -59,7 +59,7 @@ monitra-engine = { path = "crates/engine" }
 monitra-agent = { path = "crates/agent" }
 monitra-tui = { path = "crates/tui" }
 notify-webhook = { path = "crates/notify-webhook" }
-clap = "=4.6.7"
+clap = "=4.6.9"
 axum = "0.8"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
