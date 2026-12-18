@@ -1,10 +1,10 @@
 name: PR Title Lint
 
-# pull_request_target so this runs (with base-repo permissions) even for
-# fork PRs, since it only reads the PR title via the API — it never checks
-# out or executes PR code.
+# Plain pull_request: GitHub restricts pull_request_target on public
+# repositories by default, and this job only reads the PR title, which needs
+# no base-repo permissions even for fork PRs.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, synchronize]
 
 permissions:
