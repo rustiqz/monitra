@@ -34,7 +34,7 @@ async fn corrupt_interval_is_quarantined_without_hiding_other_monitors() {
     let conn = rusqlite::Connection::open(dir.path().join("monitra.db")).expect("open raw sqlite");
     conn.execute(
         "UPDATE monitors SET interval_secs = -1 WHERE id = ?1",
-        [bad.id],
+        [bad.id as i64],
     )
     .expect("poison row");
     let monitors = store.list_monitors().await.expect("list monitors");

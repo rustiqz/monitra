@@ -6,7 +6,7 @@ members = ["crates/*"]
 # The one product version, written by scripts/release.py on each release. Every
 # crate inherits it so `monitra --version` (clap reads monitra-cli's own
 # version) and the release tag can never disagree.
-version = "0.1.4"
+version = "0.1.5"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 
@@ -59,7 +59,7 @@ monitra-engine = { path = "crates/engine" }
 monitra-agent = { path = "crates/agent" }
 monitra-tui = { path = "crates/tui" }
 notify-webhook = { path = "crates/notify-webhook" }
-clap = "=4.6.7"
+clap = "=4.6.9"
 axum = "0.8"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
